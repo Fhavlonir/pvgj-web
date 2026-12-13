@@ -1,0 +1,7 @@
+
+site:
+  title: Pirayorna
+  description: 🐟
+  base_url: https://pirayorna.se
+posts:
+  rss: rss.xml
